@@ -1,0 +1,35 @@
+name: 问题反馈
+description: 反馈 Alxa Store 插件的问题或建议
+title: "[反馈] "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 发生了什么？你期望的结果是什么？
+      placeholder: 请描述问题
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 怎样一步步复现这个问题？
+      placeholder: |
+        1. 打开……
+        2. 点击……
+        3. 出现……
+    validations:
+      required: false
+  - type: textarea
+    id: version
+    attributes:
+      label: 版本信息
+      description: 插件版本、iOS 版本与设备（从插件内反馈会自动填好）
+      placeholder: |
+        插件版本：
+        系统：
+        设备：
+    validations:
+      required: false
