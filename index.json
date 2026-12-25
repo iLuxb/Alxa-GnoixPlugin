@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T05:52:50Z",
+  "updatedAt": "2026-12-25T05:58:20Z",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.37",
+      "version": "1.4.38",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1543313,
-      "sha256": "892c73a07ec9b3848fa1d9fc3cba3f0e1c51a792a8e60d77e784b0bee2deebe5",
+      "fileSize": 1545253,
+      "sha256": "719ac41037adff49780aa48b67760125fb18caed964502a0f92a98be8a613b4f",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T05:52:50Z",
-      "changelog": "1.4.37：修复容器误关联（INSAV 被关联到 HentaiPark）：bundleId 匹配加名称兼容护栏，交接只绑版本一致的变更，清理已污染的绑定"
+      "updatedAt": "2026-12-25T05:58:20Z",
+      "changelog": "1.4.38：容器更新中心按最近更新排序（最新版本发布时间倒序，无日期回落名称序）"
     }
   ]
 }
