@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T10:27:25+08:00",
+  "updatedAt": "2026-12-25T10:34:11+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.20",
+      "version": "1.4.21",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1482703,
-      "sha256": "e6341381cb73893364046af5e95009000681144d2cdad55ddd4fafcdccb84113",
+      "fileSize": 1488775,
+      "sha256": "42677a1a84872ff2b7ea6b2e44f5ea404a8551c3240ee71705141a1b0047ec33",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T10:27:25+08:00",
-      "changelog": "1.4.20：容器更新中心，容器已装清单按 bundleId 自动关联已关注/订阅源/HiWiki，筛选有更新/已最新/无源，无源可手动关联仓库或源地址"
+      "updatedAt": "2026-12-25T10:34:11+08:00",
+      "changelog": "1.4.21：容器更新中心卡片单箭头满宽、页面加标题；清单只认真实容器 bundleId+版本，去掉同名误关联与残留空包"
     }
   ]
 }
