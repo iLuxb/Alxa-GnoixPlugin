@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T03:44:30Z",
+  "updatedAt": "2026-12-25T11:58:44+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.28",
+      "version": "1.4.29",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1558492,
-      "sha256": "b2fc42193da90c41d7d8dde0c5e531d2f93cbbab0086a57e010eb4d579a3f5cc",
+      "fileSize": 1559309,
+      "sha256": "8c1c8a94cb12760cb7cf9c8e3fc65e5cf29016016ebf94d8960d967e59949fdf",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T03:44:30Z",
-      "changelog": "1.4.28 容器关联修复：Erosion-CN 等带后缀源名补去后缀匹配键，多出处同名候选不再放弃关联"
+      "updatedAt": "2026-12-25T11:58:44+08:00",
+      "changelog": "1.4.29 INSAV 关联修复：去 -releases 后缀匹配键，同名且 bundleId 末段一致时放行关联"
     }
   ]
 }
