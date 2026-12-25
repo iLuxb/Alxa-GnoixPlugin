@@ -9,7 +9,9 @@ Alxa Store 是 Gnoix 的插件，补齐 Gnoix 源只支持 JSON 的缺口：任�
 在 Gnoix 插件源中订阅：
 
 ```
-https://raw.githubusercontent.com/iLuxb/Alxa-GnoixPlugin/main/index.json
+https://alxa-plugin.pages.dev/index.json
+
+  （备用地址，同样可用：`https://raw.githubusercontent.com/iLuxb/Alxa-GnoixPlugin/main/index.json`）
 ```
 
 订阅后即可在 Gnoix 内获取与更新插件。插件包发布在本仓库的 Release 中。
