@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T10:00:01+08:00",
+  "updatedAt": "2026-12-25T10:14:05+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.18",
+      "version": "1.4.19",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1308344,
-      "sha256": "09098da5eca3001a50fec0e7c723a542a8546cce889104f889b3fdc083abd1d0",
+      "fileSize": 1342794,
+      "sha256": "b5d8dde7a8ba34abbc57c0b7eaa4d959aba45e85de9370e6beb1e560fab7d9c4",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T10:00:01+08:00",
-      "changelog": "1.4.18：多 forge 收录（Codeberg/Gitea/Forgejo 及自建实例仓库与 Release 链接粘贴收录、更新监控、版本历史）"
+      "updatedAt": "2026-12-25T10:14:05+08:00",
+      "changelog": "1.4.19：下载镜像竞速测速选最快节点；SHA-256 完整性校验（GitHub/forge digest、HiWiki 与源 sha256，校验失败自动换源重试）"
     }
   ]
 }
