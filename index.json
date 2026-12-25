@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-24T21:48:59+08:00",
+  "updatedAt": "2026-12-25T09:54:20+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.16",
+      "version": "1.4.17",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1263186,
-      "sha256": "4905c875f6b5d816cc3cf5c0fbf47997fb4c689d56b3810c7d03105c4f6d62d6",
+      "fileSize": 1300023,
+      "sha256": "f8349557b6fb6e1149b431cc87da823f61a625cffb3c8f7746edf558ae0aebbd",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-24T21:48:59+08:00",
-      "changelog": "1.4.16：预发布通道（全局开关+单应用覆盖），版本历史改 GitHub Releases 式列表与版本详情页"
+      "updatedAt": "2026-12-25T09:54:20+08:00",
+      "changelog": "1.4.17：资产变体锁定（详情安装包选择，自动/锁定变体/自定义关键词，匹配不到回退自动并提示）"
     }
   ]
 }
