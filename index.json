@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T07:29:32Z",
+  "updatedAt": "2026-12-25T09:51:16Z",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.41",
+      "version": "1.4.42",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1542986,
-      "sha256": "908a9c682defd4e2db4025599baa30f557a821fb442ec25c5cb04367a4133abb",
+      "fileSize": 1554103,
+      "sha256": "d186b852851234b137ca220c3ecc6210bef2566afbb11f31882783e36227567d",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T07:29:32Z",
-      "changelog": "1.4.41：容器应用更新中心无可更新时显示绿色对勾「全部为最新」空状态"
+      "updatedAt": "2026-12-25T09:51:16Z",
+      "changelog": "1.4.42：接入宿主插件设置入口，宿主列表显示「设置」，点入与插件内完全相同的设置页"
     }
   ]
 }
