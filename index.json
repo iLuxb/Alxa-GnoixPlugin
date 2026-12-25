@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T06:05:44Z",
+  "updatedAt": "2026-12-25T06:54:45Z",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.39",
+      "version": "1.4.40",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1548230,
-      "sha256": "f73f46e29be96523c2a1c6a75cbc654f3946b0085066f49a2b7b8262612a849d",
+      "fileSize": 1539542,
+      "sha256": "85194b19f5d052a12d069b6f4b8c53a5c96d5012527b3349f7e1d79b5c0200f3",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T06:05:44Z",
-      "changelog": "1.4.39：详情截图加载失败自动移除，全部失败整区隐藏，不再留大面积空白占位"
+      "updatedAt": "2026-12-25T06:54:45Z",
+      "changelog": "1.4.40：容器应用更新中心默认显示可更新、全部放最右；主屏与长列表去掉玻璃效果只留控件，提升滚动性能"
     }
   ]
 }
