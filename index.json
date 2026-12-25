@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:58:44+08:00",
+  "updatedAt": "2026-12-25T12:04:11+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
@@ -11,8 +11,13 @@
       "fileSize": 1559309,
       "sha256": "8c1c8a94cb12760cb7cf9c8e3fc65e5cf29016016ebf94d8960d967e59949fdf",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T11:58:44+08:00",
-      "changelog": "1.4.29 INSAV 关联修复：去 -releases 后缀匹配键，同名且 bundleId 末段一致时放行关联"
+      "updatedAt": "2026-12-25T12:04:11+08:00",
+      "changelog": "1.4.29 INSAV 关联修复：去 -releases 后缀匹配键，同名且 bundleId 末段一致时放行关联",
+      "author": "iLuxb",
+      "category": "tools",
+      "details": "订阅源、GitHub/forge 仓库收录与更新监控、容器更新中心",
+      "iconSymbol": "storefront"
     }
-  ]
+  ],
+  "name": "Alxa Store 插件源"
 }
