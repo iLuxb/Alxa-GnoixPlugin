@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T11:11:19+08:00",
+  "updatedAt": "2026-12-25T11:18:33+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.26",
+      "version": "1.4.27",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1556486,
-      "sha256": "ce7f9d7375d07b8b4a71b6424a6840e916fc230261acf0188d727b3d53dee6f0",
+      "fileSize": 1556554,
+      "sha256": "a6d3f194b590d7410ed250b6ba83a8612bb6a953cb4c90b37dec253e703f020e",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T11:11:19+08:00",
-      "changelog": "1.4.26：容器关联再完善，多源同应用候选折叠，外部源字段全覆盖，未关联继续减少"
+      "updatedAt": "2026-12-25T11:18:33+08:00",
+      "changelog": "1.4.27：manifest 增加 updateURL 指向插件源，插件中心可直接显示更新"
     }
   ]
 }
