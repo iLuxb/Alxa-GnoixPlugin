@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T12:08:15+08:00",
+  "updatedAt": "2026-12-25T12:23:32+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.30",
+      "version": "1.4.31",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1559300,
-      "sha256": "f7a70f46fbd8ae904c16b00120bd6813f45338dd5a122a3178d284ff895516e3",
+      "fileSize": 1537214,
+      "sha256": "11ed9a846d9b312d067109e7924f999d3d60c13cc4ed3d77a9eddcd45d7611c4",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T12:08:15+08:00",
-      "changelog": "1.4.30 updateURL 换 jsDelivr 镜像，插件中心更新检查更稳"
+      "updatedAt": "2026-12-25T12:23:32+08:00",
+      "changelog": "1.4.31 去掉镜像竞速，下载用宿主候选串行兜底；安装前预检加过渡提示"
     }
   ]
 }
