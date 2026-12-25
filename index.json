@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T05:58:20Z",
+  "updatedAt": "2026-12-25T06:05:44Z",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.38",
+      "version": "1.4.39",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1545253,
-      "sha256": "719ac41037adff49780aa48b67760125fb18caed964502a0f92a98be8a613b4f",
+      "fileSize": 1548230,
+      "sha256": "f73f46e29be96523c2a1c6a75cbc654f3946b0085066f49a2b7b8262612a849d",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T05:58:20Z",
-      "changelog": "1.4.38：容器更新中心按最近更新排序（最新版本发布时间倒序，无日期回落名称序）"
+      "updatedAt": "2026-12-25T06:05:44Z",
+      "changelog": "1.4.39：详情截图加载失败自动移除，全部失败整区隐藏，不再留大面积空白占位"
     }
   ]
 }
