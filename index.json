@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T10:14:05+08:00",
+  "updatedAt": "2026-12-25T10:27:25+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.19",
+      "version": "1.4.20",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1342794,
-      "sha256": "b5d8dde7a8ba34abbc57c0b7eaa4d959aba45e85de9370e6beb1e560fab7d9c4",
+      "fileSize": 1482703,
+      "sha256": "e6341381cb73893364046af5e95009000681144d2cdad55ddd4fafcdccb84113",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T10:14:05+08:00",
-      "changelog": "1.4.19：下载镜像竞速测速选最快节点；SHA-256 完整性校验（GitHub/forge digest、HiWiki 与源 sha256，校验失败自动换源重试）"
+      "updatedAt": "2026-12-25T10:27:25+08:00",
+      "changelog": "1.4.20：容器更新中心，容器已装清单按 bundleId 自动关联已关注/订阅源/HiWiki，筛选有更新/已最新/无源，无源可手动关联仓库或源地址"
     }
   ]
 }
