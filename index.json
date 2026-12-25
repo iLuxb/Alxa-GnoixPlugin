@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-25T05:20:15Z",
+  "updatedAt": "2026-12-25T05:31:44Z",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.34",
+      "version": "1.4.35",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1524724,
-      "sha256": "7f7ec2f6f7c3736fb2b30dfe5e0896ec1a64ef3d448cbe704385aec04025df64",
+      "fileSize": 1537405,
+      "sha256": "611caabb88c5373dcd082e6b49ef44065bad9da919e24406600f78e14a5af294",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T05:20:15Z",
-      "changelog": "1.4.34：更新检查与订阅推荐切 CDN（alxa-plugin.pages.dev），raw 地址保留兼容"
+      "updatedAt": "2026-12-25T05:31:44Z",
+      "changelog": "1.4.35：安装前预检弹窗在容器更新中心/详情/列表当前页立即呈现，正在预检过渡状态各页面可见"
     }
   ]
 }
