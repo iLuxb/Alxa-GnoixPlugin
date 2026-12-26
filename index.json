@@ -1,19 +1,19 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-26T12:23:16Z",
+  "updatedAt": "2026-12-26T12:31:12Z",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.44",
+      "version": "1.4.45",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1637293,
-      "sha256": "869253d8d15cb123fc2fb1e56c17b81cdd5d2c95b64280cc61228eef6ad81eaf",
+      "fileSize": 1649479,
+      "sha256": "e59a56f83c2f5b17159a344db503280c5aea4ec83a4c4a612aec3add66b6df20",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-26T12:23:16Z",
-      "changelog": "1.4.44：已下载管理，下载完成可选容器内安装/分享IPA/仅保存，多版保留智能淘汰，长按钉住，清理未保留"
+      "updatedAt": "2026-12-26T12:31:12Z",
+      "changelog": "1.4.45：已下载优化，真实图标回填、点条目弹菜单、弹窗含应用名版本、主屏已下载入口"
     }
   ]
 }
