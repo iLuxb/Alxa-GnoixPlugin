@@ -1,19 +1,19 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-25T09:51:16Z",
+  "updatedAt": "2026-12-26T02:38:59Z",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.42",
+      "version": "1.4.43",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1554103,
-      "sha256": "d186b852851234b137ca220c3ecc6210bef2566afbb11f31882783e36227567d",
+      "fileSize": 1564215,
+      "sha256": "5bd7cfa6519fbea849e77ee7b419e69bcbc3bb2dbeff6f0e7e3d17c69f525d3e",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-25T09:51:16Z",
-      "changelog": "1.4.42：接入宿主插件设置入口，宿主列表显示「设置」，点入与插件内完全相同的设置页"
+      "updatedAt": "2026-12-26T02:38:59Z",
+      "changelog": "1.4.43：容器应用更新中心右上角加刷新按钮，刷新中图标变菊花、空状态显示刷新中，结束后恢复"
     }
   ]
 }
