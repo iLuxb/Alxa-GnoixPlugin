@@ -1,19 +1,19 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-26T14:52:23Z",
+  "updatedAt": "2026-12-26T15:04:32Z",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.53",
+      "version": "1.4.54",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1707905,
-      "sha256": "d9feaca07850f290d088f58cead08e7dd906f40cf16add0252c7bdc7ccb77be2",
+      "fileSize": 1732919,
+      "sha256": "b665f3954de84d69a987449ac53563e598ce4f81c8c6fe545c6226362a2bee95",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-26T14:52:23Z",
-      "changelog": "1.4.53：修复聚合源托管仓库误并出处、异常大版本号误报更新"
+      "updatedAt": "2026-12-26T15:04:32Z",
+      "changelog": "1.4.54：综合版本形态/更新时间/已装版本/来源可信度判断更新，build 号不误报，手动切换出处记住生效"
     }
   ]
 }
