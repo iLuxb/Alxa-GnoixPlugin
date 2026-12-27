@@ -1,19 +1,19 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-27T08:29:25+08:00",
+  "updatedAt": "2026-12-27T08:42:58+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.56",
+      "version": "1.4.60",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1738957,
-      "sha256": "60af974d99bf4b551e51ac0a55734b0aba0db63d77138dda1d78fd7faf5bcceb",
+      "fileSize": 1745776,
+      "sha256": "74102f929733cfb8a02840179b35f19109acd94d1c21e3d919aace42e5eecccb",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-27T08:29:25+08:00",
-      "changelog": "1.4.56：设置行按 iOS 设置规格精致化，图标满色块白符号放大、分隔线对齐标题"
+      "updatedAt": "2026-12-27T08:42:58+08:00",
+      "changelog": "1.4.60：设置行精致化、取消订阅文案、源地址点按复制、最近更新闲时显示刷新时间、弹窗顺滑动画"
     }
   ]
 }
