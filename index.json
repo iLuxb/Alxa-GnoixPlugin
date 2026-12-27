@@ -1,19 +1,19 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-27T14:08:18+08:00",
+  "updatedAt": "2026-12-27T20:20:42+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.68",
+      "version": "1.4.69",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1811022,
-      "sha256": "faab46bd2ade13d1ca0253afea0e33e15f69da71eab8069f00ae5d24d4b847d6",
+      "fileSize": 1817371,
+      "sha256": "586ff9e7cf0592399cd957b28638a9ad0441cba1892ba68f579e9e51ce33b553",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-27T14:08:18+08:00",
-      "changelog": "1.4.68：红果果关联修复，副标题名称自动与手动关联"
+      "updatedAt": "2026-12-27T20:20:42+08:00",
+      "changelog": "1.4.69：共享别名唯一性护栏，模板别名不参与自动关联"
     }
   ]
 }
