@@ -1,19 +1,19 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-27T09:29:23+08:00",
+  "updatedAt": "2026-12-27T09:38:58+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.63",
+      "version": "1.4.64",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1772029,
-      "sha256": "050249f05e7d5f5314b6e5393cfb8b384c3d1a78ed6a9468599ecbf985a84b27",
+      "fileSize": 1780743,
+      "sha256": "121f18f4f2b486e969d12051d7f0abf02fc29ba5dd50d3e50f3639bc0d7d6d51",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-27T09:29:23+08:00",
-      "changelog": "1.4.63：下载完成三选一锚定触发的获取按钮，原生动画位置修正，仅保存按钮可见"
+      "updatedAt": "2026-12-27T09:38:58+08:00",
+      "changelog": "1.4.64：五处弹窗锚点收小到触发控件，统一气泡弹出，不再居中大窗"
     }
   ]
 }
