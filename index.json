@@ -1,19 +1,19 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-27T10:24:50+08:00",
+  "updatedAt": "2026-12-27T14:08:18+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.67",
+      "version": "1.4.68",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1807716,
-      "sha256": "87ccc639d177a60b011048cdde7b5c76a43439ad6c9556bd330668dc42e29f23",
+      "fileSize": 1811022,
+      "sha256": "faab46bd2ade13d1ca0253afea0e33e15f69da71eab8069f00ae5d24d4b847d6",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-27T10:24:50+08:00",
-      "changelog": "1.4.67：文案正式化，提示、指南与设置页脚统一简洁正式表述"
+      "updatedAt": "2026-12-27T14:08:18+08:00",
+      "changelog": "1.4.68：红果果关联修复，副标题名称自动与手动关联"
     }
   ]
 }
