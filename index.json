@@ -1,20 +1,20 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-29T22:51:41+08:00",
+  "updatedAt": "2026-12-29T23:06:19+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "iconSymbol": "storefront.fill",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.75",
+      "version": "1.4.76",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1914273,
-      "sha256": "380693c0e81677586012743ec713925262f34fc05c7577ef989028bcff175d1c",
+      "fileSize": 1922614,
+      "sha256": "b18a1352e574a3e20f0effaf8947109773b5fce900a4bb36bc7a18dbfc3313d6",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-29T22:51:41+08:00",
-      "changelog": "1.4.75：首次切页优化，register后台预热、预加载解耦、横幅防跳"
+      "updatedAt": "2026-12-29T23:06:19+08:00",
+      "changelog": "1.4.76：行模型Equatable优化刷新/进度重渲染，诊断日志按钮移右上角"
     }
   ]
 }
