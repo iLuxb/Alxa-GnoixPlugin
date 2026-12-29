@@ -1,20 +1,20 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-29T21:07:24+08:00",
+  "updatedAt": "2026-12-29T22:16:06+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "iconSymbol": "storefront.fill",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.73",
+      "version": "1.4.74",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1901367,
-      "sha256": "75a4d8b3ca69f17414511a9ee6762e4c50267c098d33d54cf2b3da1213f263bb",
+      "fileSize": 1902646,
+      "sha256": "cdb16e9053405ca7f54db2b6c7b3125fe77f8166e5200b2bf64b4dbac1b0a339",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-29T21:07:24+08:00",
-      "changelog": "1.4.73：快速滚动优化：行按钮去玻璃，滚动期图标停稳补加载"
+      "updatedAt": "2026-12-29T22:16:06+08:00",
+      "changelog": "1.4.74：修下载完成气泡消失；底部标签图标换 storefront"
     }
   ]
 }
