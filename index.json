@@ -1,19 +1,19 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-29T20:35:26+08:00",
+  "updatedAt": "2026-12-29T20:53:17+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.71",
+      "version": "1.4.72",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1846703,
-      "sha256": "0b14bd2c12d312974b067bf3e68b98ef6520d3c17867f27dadfb6d3da73b1a8c",
+      "fileSize": 1871280,
+      "sha256": "5e110e98488aadf28f51c450a4390b8093f837ec25dc88434e1c87fd515c06f4",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-29T20:35:26+08:00",
-      "changelog": "1.4.71：性能第一轮止血与埋点，大量订阅源打开与刷新更流畅"
+      "updatedAt": "2026-12-29T20:53:17+08:00",
+      "changelog": "1.4.72：性能第二轮：派生快照后台计算，大量订阅源打开与刷新无感知"
     }
   ]
 }
