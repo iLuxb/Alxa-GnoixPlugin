@@ -13,7 +13,7 @@
       "sha256": "f6302cfcbaee541219843c691526170554a3e549a23d91308f251114cefecb14",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
       "updatedAt": "2026-12-29T19:45:38+08:00",
-      "changelog": "1.4.70：搜索无安装包文案与别名残余护栏，模板别名不参与自动关联"
+      "changelog": "1.4.70：搜索结果无安装包文案优化；别名残余护栏，通用别名不单独判已装"
     }
   ]
 }
