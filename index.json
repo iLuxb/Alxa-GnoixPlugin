@@ -5,6 +5,7 @@
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
+      "iconSymbol": "storefront.fill",
       "filename": "Alxa.gnoixplugin",
       "version": "1.4.73",
       "apiVersion": 1,
