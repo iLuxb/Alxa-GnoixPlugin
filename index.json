@@ -1,19 +1,19 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-29T20:53:17+08:00",
+  "updatedAt": "2026-12-29T21:07:24+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.72",
+      "version": "1.4.73",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1871280,
-      "sha256": "5e110e98488aadf28f51c450a4390b8093f837ec25dc88434e1c87fd515c06f4",
+      "fileSize": 1901367,
+      "sha256": "75a4d8b3ca69f17414511a9ee6762e4c50267c098d33d54cf2b3da1213f263bb",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-29T20:53:17+08:00",
-      "changelog": "1.4.72：性能第二轮：派生快照后台计算，大量订阅源打开与刷新无感知"
+      "updatedAt": "2026-12-29T21:07:24+08:00",
+      "changelog": "1.4.73：快速滚动优化：行按钮去玻璃，滚动期图标停稳补加载"
     }
   ]
 }
