@@ -1,20 +1,20 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-30T08:28:11+08:00",
+  "updatedAt": "2026-12-30T18:23:31+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "iconSymbol": "storefront.fill",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.77",
+      "version": "1.4.78",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 1927367,
-      "sha256": "58bb9118477819ac164d3f66e808e1297f6244aa61b11aea93c4105a2ed3b55f",
+      "fileSize": 2001142,
+      "sha256": "2ff0863d38799f8d73fad802e0227386d710eb4d8ff6c99eb1e52003e2e27b2f",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-30T08:28:11+08:00",
-      "changelog": "1.4.77：容器更新中心下载完按钮显示安装，点开居中大窗菜单，不再弹气泡"
+      "updatedAt": "2026-12-30T18:23:31+08:00",
+      "changelog": "1.4.78：应用列表本地搜索与字母索引（按住滑动、玻璃气泡），更新中心安装后状态即时刷新，列表性能优化"
     }
   ]
 }
