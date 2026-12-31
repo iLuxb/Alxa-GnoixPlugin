@@ -1,20 +1,20 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-31T14:38:45+08:00",
+  "updatedAt": "2026-12-31T15:15:15+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "iconSymbol": "storefront.fill",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.86",
+      "version": "1.4.87",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 2089781,
-      "sha256": "ee3348f2e62bb7afe322bbec2d8176d999d34a9eb1afaa277fa0b635bc32105f",
+      "fileSize": 2104172,
+      "sha256": "35f283c7ef6c9615b10c94d63ef7f1040c8e33fdd5f1effe27d6eef5180ceccb",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-31T14:38:45+08:00",
-      "changelog": "1.4.86：优化更新提示，居中弹窗展示，操作更顺畅"
+      "updatedAt": "2026-12-31T15:15:15+08:00",
+      "changelog": "1.4.87：优化操作反馈与更新检查，修复最近更新卡片背景延迟"
     }
   ]
 }
