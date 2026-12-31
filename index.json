@@ -1,20 +1,20 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2026-12-31T13:08:28+08:00",
+  "updatedAt": "2026-12-31T13:46:18+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "iconSymbol": "storefront.fill",
       "filename": "Alxa.gnoixplugin",
-      "version": "1.4.82",
+      "version": "1.4.84",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 2019948,
-      "sha256": "cf7a01210f68fb39cf1413f5d690617f5da38f9f7f8a215c458010bf7bf63f64",
+      "fileSize": 2077830,
+      "sha256": "5548d05d3dd24b2ecc2e4c4820e415d880c092aeade09d8a1174383d4d7b2544",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/Alxa.gnoixplugin",
-      "updatedAt": "2026-12-31T13:08:28+08:00",
-      "changelog": "1.4.82：已下载页点容器内安装先关页再交接，宿主弹窗直接显示"
+      "updatedAt": "2026-12-31T13:46:18+08:00",
+      "changelog": "1.4.84：新增更新日志与更新提示，优化安装包清理"
     }
   ]
 }
