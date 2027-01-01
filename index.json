@@ -1,20 +1,20 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2027-01-01T10:23:20+08:00",
+  "updatedAt": "2027-01-01T11:11:48+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "iconSymbol": "storefront.fill",
       "filename": "AlxaStore.gnoixplugin",
-      "version": "1.4.89",
+      "version": "1.4.90",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 2205586,
-      "sha256": "46eeaa1a71dc11c4952a63405f8a3207faffcb389359c0e492134ed36beffee5",
+      "fileSize": 2211510,
+      "sha256": "e23c5ea7a87d8ca06e315ecb4f7bd7d689bde5fe8e305fdec5eabbfdd4920812",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/AlxaStore.gnoixplugin",
-      "updatedAt": "2027-01-01T10:23:20+08:00",
-      "changelog": "1.4.89：🎉 元旦快乐，感谢陪伴；优化插件信息展示；优化更新检查效率；新增剪贴板链接识别：复制链接后打开插件可一键收录；优化安装包清理：提示可释放空间，一键清理旧版本；优化更新中心排序：重要更新优先展示；优化下载体验：支持断点续传，失败自动换源；新增跨平台仓库搜索：一次搜索多个代码平台；新增订阅源状态提示：源异常时提前告知；详情页新增版本历史时间线；优化下载体验：下载中任务可随时查看与取消"
+      "updatedAt": "2027-01-01T11:11:48+08:00",
+      "changelog": "1.4.90：🎉 元旦快乐，感谢陪伴；优化版本历史展示"
     }
   ]
 }
