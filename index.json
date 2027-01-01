@@ -1,20 +1,20 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2027-01-01T14:24:48+08:00",
+  "updatedAt": "2027-01-01T20:50:38+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "iconSymbol": "storefront.fill",
       "filename": "AlxaStore.gnoixplugin",
-      "version": "1.4.92",
+      "version": "1.4.93",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 2351890,
-      "sha256": "6b538e601550cd36cab59ef6564464f46956a074cb66fd3435916d61fe4fedd2",
+      "fileSize": 2350947,
+      "sha256": "605b0af891d0654d3ae09de798ccb827b7876384be81e9c16ca4e75f82085158",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/AlxaStore.gnoixplugin",
-      "updatedAt": "2027-01-01T14:24:48+08:00",
-      "changelog": "1.4.92：🎉 元旦快乐，感谢陪伴；优化设置页布局与订阅源管理；新增剪贴板访问开关；优化更新日志展示；改善用户体验与性能；解决一些已知问题"
+      "updatedAt": "2027-01-01T20:50:38+08:00",
+      "changelog": "1.4.93：🎉 元旦快乐，感谢陪伴；优化更新提示弹窗，内容较多时可在框内滚动查看；优化应用版本历史的排版与间距；优化更新日志页的排版与信息层级；改善用户体验与性能；解决一些已知问题"
     }
   ]
 }
