@@ -1,20 +1,20 @@
 {
   "name": "Alxa Store 插件源",
-  "updatedAt": "2027-01-01T22:53:50+08:00",
+  "updatedAt": "2027-01-02T14:33:41+08:00",
   "plugins": [
     {
       "id": "app.alxa.spike",
       "name": "Alxa Store",
       "iconSymbol": "storefront.fill",
       "filename": "AlxaStore.gnoixplugin",
-      "version": "1.4.94",
+      "version": "1.4.95",
       "apiVersion": 1,
       "entryClass": "AlxaSpikeEntry",
-      "fileSize": 2461015,
-      "sha256": "fcdbfbb25ee73f02b4dd47e3027bdbbba5fc12bae6e9b34177c40b449efc2891",
+      "fileSize": 2497459,
+      "sha256": "2c257b6ad271727ee4718ac5ce3048e8353065182dca7d94fe94197e5e6087c4",
       "downloadURL": "https://github.com/iLuxb/Alxa-GnoixPlugin/releases/download/plugin-latest/AlxaStore.gnoixplugin",
-      "updatedAt": "2027-01-01T22:53:50+08:00",
-      "changelog": "1.4.94：🎉 元旦快乐，感谢陪伴；新增忽略更新，可在更新中心管理已忽略的应用；首页搜索支持识别仓库链接，直达对应仓库；优化通知提示的样式与交互，支持上滑关闭；更换关联源时可直接点选全部出处；优化更新提示弹窗的细节展示；改善用户体验与性能；解决一些已知问题"
+      "updatedAt": "2027-01-02T14:33:41+08:00",
+      "changelog": "1.4.95：🎉 元旦快乐，感谢陪伴；新增应用更新日志翻译，支持译文与原文切换，并可设置目标语言；容器应用更新中心刷新时显示检查进度；优化更新提示弹窗的排版与阅读体验；改善用户体验与性能；解决一些已知问题"
     }
   ]
 }
